@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h2>My Calculator</h2>
+    <input id="display" readonly>
+    <div id="buttons"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
